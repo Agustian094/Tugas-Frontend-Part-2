@@ -1,0 +1,10 @@
+# Node modules
+latihan-backend/node_modules/
+latihan-frontend/node_modules/
+
+# env
+latihan-backend/.env
+latihan-frontend/.env
+
+# build
+latihan-frontend/build/
